@@ -2,6 +2,7 @@ const unsplash = (id: string, w = 1024) =>
   `https://images.unsplash.com/${id}?auto=format&fit=crop&w=${w}&q=80`;
 
 export const assets = {
+  logo: "/Logo.png",
   heroCommunity: unsplash("photo-1488521787991-ed7bbaae773c", 1920),
   initiativeFood: unsplash("photo-1546069901-ba9599a7e63c"),
   initiativeMedical: unsplash("photo-1576091160399-112ba8d25d1d"),

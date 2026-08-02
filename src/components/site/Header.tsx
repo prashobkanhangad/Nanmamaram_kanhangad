@@ -2,8 +2,9 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Heart, Menu, X } from "lucide-react";
+import { Menu, X } from "lucide-react";
 import { useState } from "react";
+import { assets } from "@/lib/assets";
 
 const nav = [
   { href: "/", label: "Home" },
@@ -46,11 +47,20 @@ export function Header() {
   return (
     <header className="sticky top-0 z-40 w-full border-b border-border/60 bg-background/80 backdrop-blur-lg">
       <div className="container-page flex h-16 items-center justify-between">
-        <Link href="/" className="flex items-center gap-2 font-display text-xl font-semibold tracking-tight">
-          <span className="grid h-9 w-9 place-items-center rounded-full bg-primary text-primary-foreground">
-            <Heart className="h-4 w-4" aria-hidden />
+        <Link href="/" className="flex items-center gap-2.5 font-display text-xl font-semibold tracking-tight">
+          <img
+            src={assets.logo}
+            alt="Nanmamaram Kanhangad"
+            width={44}
+            height={44}
+            className="h-11 w-11 rounded-full bg-white object-contain shadow-sm ring-1 ring-border/60"
+          />
+          <span className="leading-tight">
+            Nanmamaram
+            <span className="block text-[10px] font-sans font-semibold uppercase tracking-[0.14em] text-muted-foreground">
+              Tree of Goodness
+            </span>
           </span>
-          <span>Nanmamaram</span>
         </Link>
         <nav aria-label="Primary" className="hidden items-center gap-1 lg:flex">
           {nav.map((n) => (
